@@ -1,6 +1,6 @@
 {
-  "name": "부동산 계약서 & 가계약 문자 PRO",
-  "short_name": "계약서PRO",
+  "name": "정상부동산 계약서 & 가계약 문자 PRO",
+  "short_name": "정상계약서",
   "description": "공인중개사 실무용 매매·임대차 계약서 및 가계약 문자 생성기",
   "start_url": "./index.html",
   "scope": "./",
