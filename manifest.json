@@ -1,0 +1,25 @@
+{
+  "name": "부동산 계약서 & 가계약 문자 PRO",
+  "short_name": "계약서PRO",
+  "description": "공인중개사 실무용 매매·임대차 계약서 및 가계약 문자 생성기",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
